@@ -1,0 +1,28 @@
+CUSTOMER SEGMENT ACTIONS – RFM ANALYSIS
+
+-----------------------------------------
+CHAMPIONS
+-----------------------------------------
+1. Provide VIP loyalty rewards and exclusive memberships.
+2. Give early access to new product launches and premium products.
+3. Offer personalized premium support and special appreciation discounts.
+
+-----------------------------------------
+LOYAL CUSTOMERS
+-----------------------------------------
+1. Encourage referrals with bonus points or coupon rewards.
+2. Provide subscription or bundle discounts to increase repeat purchases.
+3. Recommend complementary or cross-sell products based on history.
+
+-----------------------------------------
+POTENTIAL CUSTOMERS
+-----------------------------------------
+1. Send personalized email campaigns and targeted offers.
+2. Provide limited-time discounts to boost engagement.
+3. Show product recommendations based on browsing and purchase behavior.
+
+-----------------------------------------
+AT RISK CUSTOMERS
+-----------------------------------------
+1. Send win-back coupons or special comeback discounts.
+2. Collect feed
